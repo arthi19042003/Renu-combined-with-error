@@ -1,0 +1,130 @@
+/* Whole Page White Background */
+.profile-page-bg {
+  min-height: 100vh;
+  width: 100%;
+  background: #ffffff;
+  padding: 90px 20px 40px;
+  display: flex;
+  background: url("../assets/profile-bg.jpg") center/cover no-repeat;
+  justify-content: center;
+}
+
+/* Profile Content Box */
+.profile-container {
+  width: 900px;
+  background: #fff;
+  padding: 30px;
+  border-radius: 12px;
+  border: 1px solid #ececec;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+}
+
+.profile-container h1 {
+  font-size: 28px;
+  font-weight: 650;
+  color: #5b2eca;
+  text-align: center;
+  margin-bottom: 25px;
+  background: none;
+  border: none;
+  padding: 0;
+}
+
+
+/* Section Title */
+.profile-container h2 {
+  font-size: 18px;
+  font-weight: 600;
+  color: #5b2eca;
+  margin-bottom: 12px;
+}
+
+/* Form Card Boxes */
+.card {
+  background: #ffffff;
+  border: 1px solid #e8e8e8;
+  padding: 18px;
+  border-radius: 10px;
+  margin-bottom: 18px;
+}
+
+/* Input fields */
+input, textarea {
+  width: 100%;
+  padding: 12px;
+  border: 1px solid #cfcfe8;
+  border-radius: 8px;
+  font-size: 15px;
+  transition: .2s;
+}
+
+input:focus, textarea:focus {
+  border-color: #5b2eca;
+  box-shadow: 0 0 6px rgba(91,46,202,0.3);
+}
+
+/* Two column fields */
+.form-row {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 14px;
+}
+
+/* Skills */
+.skills-input {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.skill-tag {
+  background: #6a43ff;
+  padding: 6px 12px;
+  border-radius: 20px;
+  font-size: 14px;
+  color: #fff;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  margin: 4px;
+}
+
+.skill-remove {
+  border: none;
+  background: none;
+  color: white;
+  cursor: pointer;
+  font-size: 18px;
+}
+
+/* Add Skill Button */
+.add-skill-btn {
+  background: linear-gradient(90deg, #5b2eca, #8a4ff2);
+  border: none;
+  padding: 10px;
+  border-radius: 8px;
+  color: white;
+  font-weight: 600;
+  cursor: pointer;
+}
+.add-skill-btn:hover { opacity: .9; }
+
+/* Save Button */
+.btn-primary {
+  background: linear-gradient(90deg, #5b2eca, #8a4ff2);
+  border: none;
+  padding: 14px;
+  width: 100%;
+  border-radius: 10px;
+  color: white;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+}
+.btn-primary:hover { opacity: .9; }
+
+/* Mobile */
+@media(max-width:768px){
+  .form-row { grid-template-columns: 1fr; }
+  .profile-container { width: 95%; padding: 20px; }
+}

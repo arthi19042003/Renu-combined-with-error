@@ -1,0 +1,150 @@
+/* ---------- Global App Layout ---------- */
+.App {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  
+  background-attachment: fixed;
+  font-family: "Segoe UI", sans-serif;
+}
+
+/* ---------- Auth Container (Upgraded Premium UI) ---------- */
+.auth-container {
+  width: 650px; /* Bigger card */
+  padding: 80px 60px; /* More spacing inside */
+  background: rgba(255, 255, 255, 0.78);
+  border-radius: 28px;
+  backdrop-filter: blur(28px);
+  border: 1px solid rgba(255, 255, 255, 0.55);
+
+  /* Premium shadows + glass glow */
+  box-shadow:
+    0 18px 55px rgba(110, 45, 240, 0.35),
+    0 0 90px rgba(150, 100, 255, 0.25) inset,
+    0 32px 75px rgba(120, 60, 255, 0.22),
+    inset 0 -30px 45px rgba(255, 255, 255, 0.35);
+
+  animation: fadeIn 0.5s ease-in-out;
+  text-align: center;
+}
+
+.auth-container h2 {
+  font-size: 32px;
+  font-weight: 700;
+  margin-bottom: 32px;
+  text-align: center;
+  color: #5d2bbf;
+  letter-spacing: 0.5px;
+}
+
+/* ---------- Input Fields ---------- */
+.auth-container .form-group {
+  margin-bottom: 22px;
+  text-align: left;
+}
+
+.auth-container label {
+  font-weight: 600;
+  color: #6c47d9;
+  display: block;
+  margin-bottom: 8px;
+}
+
+.auth-container input {
+  width: 100%;
+  padding: 16px;
+  border: 1px solid #cbb7ff;
+  border-radius: 12px;
+  background: rgba(255, 255, 255, 0.92);
+  font-size: 16px;
+  transition: 0.3s;
+}
+
+.auth-container input:focus {
+  border-color: #8e44ec;
+  box-shadow: 0 0 10px rgba(155, 89, 182, 0.3);
+  outline: none;
+}
+
+/* ---------- Buttons ---------- */
+.auth-container button {
+  width: 100%;
+  padding: 16px;
+  margin-top: 12px;
+  border: none;
+  border-radius: 12px;
+  font-size: 17px;
+  font-weight: 600;
+  background: linear-gradient(135deg, #8e44ec, #6c1cd8);
+  color: #fff;
+  cursor: pointer;
+  transition: 0.25s;
+}
+
+.auth-container button:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 8px 22px rgba(108, 28, 216, 0.5);
+}
+
+.auth-container button:disabled {
+  background-color: #c5a9ff;
+  cursor: not-allowed;
+}
+
+/* ---------- Links ---------- */
+.auth-container p {
+  text-align: center;
+  margin-top: 20px;
+  color: #5a4c80;
+}
+
+.auth-container a {
+  color: #8e44ec;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.auth-container a:hover {
+  text-decoration: underline;
+}
+
+/* ---------- Alerts ---------- */
+.success,
+.error {
+  padding: 12px;
+  border-radius: 8px;
+  margin-bottom: 15px;
+  font-size: 0.95rem;
+  font-weight: 500;
+}
+
+.success {
+  background: #d7f7e0;
+  color: #155724;
+  border-left: 4px solid #28a745;
+}
+
+.error {
+  background: #ffe0e3;
+  color: #721c24;
+  border-left: 4px solid #ff4b55;
+}
+
+/* ---------- Animation ---------- */
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(10px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+/* ---------- Mobile Responsive ---------- */
+@media (max-width: 768px) {
+  .auth-container {
+    width: 90%;
+    padding: 45px 30px;
+  }
+
+  .auth-container h2 {
+    font-size: 26px;
+  }
+}

@@ -1,0 +1,156 @@
+/* ================================
+   Candidates Page (Purple & White Theme)
+   ================================ */
+
+.candidates-container {
+  max-width: 1100px;
+  margin: 60px auto;
+  padding: 40px 50px;
+  font-family: "Inter", sans-serif;
+  background-color: #faf5ff; /* soft lavender */
+  min-height: 100vh;
+  border-radius: 10px;
+}
+
+/* ===== Page Title ===== */
+.candidates-container h2 {
+  font-size: 30px;
+  font-weight: 700;
+  color: #5b21b6; /* deep purple */
+  text-align: center;
+  margin-bottom: 10px;
+}
+
+.subtitle {
+  color: #6b7280;
+  text-align: center;
+  margin-bottom: 30px;
+  font-size: 16px;
+}
+
+/* ===== Table Styling ===== */
+.candidates-table {
+  width: 100%;
+  border-collapse: collapse;
+  background: #ffffff;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 4px 12px rgba(91, 33, 182, 0.08);
+}
+
+.candidates-table th,
+.candidates-table td {
+  padding: 14px 18px;
+  text-align: left;
+  font-size: 0.95rem;
+}
+
+.candidates-table th {
+  background: #f3e8ff; /* light lavender header */
+  color: #5b21b6;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.candidates-table tr:nth-child(even) {
+  background-color: #faf5ff;
+}
+
+.candidates-table tr:hover {
+  background-color: #f5f3ff;
+}
+
+/* ===== Actions Column ===== */
+.actions-col {
+  text-align: center;
+}
+
+.actions {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+}
+
+/* ===== Buttons (Purple Theme) ===== */
+.btn {
+  border: none;
+  border-radius: 8px;
+  padding: 6px 14px;
+  font-size: 0.9rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+/* Unified Purple Theme Buttons */
+.btn.shortlist {
+  background-color: #8b5cf6; /* main purple */
+  color: #ffffff;
+}
+
+.btn.reject {
+  background-color: #ede9fe; /* light lavender */
+  color: #6d28d9; /* deep purple text */
+  border: 1px solid #c4b5fd;
+}
+
+.btn.shortlist:hover {
+  background-color: #7c3aed;
+}
+
+.btn.reject:hover {
+  background-color: #f5f3ff;
+}
+
+/* ===== Status Badges ===== */
+.status-badge {
+  padding: 4px 10px;
+  border-radius: 10px;
+  font-size: 0.8rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  background-color: #ffffff;
+  color: #6d28d9;
+  box-shadow: 0 1px 2px rgba(109, 40, 217, 0.08);
+}
+
+/* Unified Purple Style */
+.status-badge.applied,
+.status-badge.shortlisted,
+.status-badge.rejected {
+  background-color: #ffffff !important;
+  color: #6d28d9 !important;
+  border: none !important;
+}
+
+/* ===== Empty State ===== */
+.empty {
+  text-align: center;
+  color: #7c3aed;
+  font-weight: 500;
+  padding: 40px;
+  font-size: 1rem;
+}
+
+/* ===== Responsive ===== */
+@media (max-width: 768px) {
+  .candidates-container {
+    padding: 20px;
+  }
+
+  .candidates-table th,
+  .candidates-table td {
+    padding: 10px 12px;
+    font-size: 0.85rem;
+  }
+
+  .actions {
+    flex-direction: column;
+    gap: 8px;
+  }
+}
+/* ===== Center the Actions Column Header ===== */
+.candidates-table th.actions-col {
+  text-align: center;
+}
